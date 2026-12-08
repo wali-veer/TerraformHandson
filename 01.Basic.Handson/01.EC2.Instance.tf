@@ -17,6 +17,6 @@ resource "aws_instance" "my_ec2_instance" {
   instance_type = "t2.nano"
 
   tags = {
-    Name = "MyEC2Instance"
+    Name = "MyEC2Instance_updated"
   }
 }
